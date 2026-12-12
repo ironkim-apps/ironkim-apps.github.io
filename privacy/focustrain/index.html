@@ -5,17 +5,71 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>집중열차 개인정보처리방침</title>
   <style>
-    body { font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height: 1.7; color: #1d1d1f; max-width: 42rem; margin: 0 auto; padding: 48px 20px; word-break: keep-all; }
-    h1 { font-size: 1.6rem; }
-    .meta { color: #6e6e73; }
-    a { color: inherit; text-underline-offset: 3px; }
+    body { font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height: 1.75; color: #1d1d1f; background: #fff; max-width: 42rem; margin: 0 auto; padding: 48px 20px 80px; word-break: keep-all; }
+    @media (prefers-color-scheme: dark) { body { color: #ececee; background: #141416; } .meta { color: #a3a3a8 !important; } h2 { border-color: #2e2e33 !important; } }
+    h1 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 8px; }
+    .meta { color: #6e6e73; margin: 0 0 32px; font-size: 0.95rem; }
+    h2 { font-size: 1.1rem; margin: 36px 0 10px; padding-top: 24px; border-top: 1px solid #eaeaea; }
+    p, li { font-size: 0.97rem; }
     ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: inherit; text-underline-offset: 3px; }
   </style>
 </head>
 <body>
-  <!-- 방침 내용을 여기에 써요. 주소: https://ironkim-apps.github.io/privacy/focustrain/ (폴더 이름을 바꾸면 주소가 바뀌어요) -->
   <h1>집중열차 개인정보처리방침</h1>
-  <p class="meta">패키지: com.ironkim.focustrain</p>
-  <p>준비 중이에요.</p>
+  <p class="meta">패키지: com.ironkim.focustrain<br>시행일: 2026년 12월 12일</p>
+
+  <h2>1. 처리하는 정보</h2>
+  <p>본 앱의 기록은 이용자의 기기 안에만 저장되며, 운영자의 서버로 전송되지 않습니다. 지도 표시와 앱 평가를 위해 아래 외부 서비스에 접속합니다.</p>
+  <ul>
+    <li>기기에만 저장되는 정보: 집중(운행) 기록, 앱 설정</li>
+    <li>이름, 이메일, 전화번호 같은 개인 식별 정보는 수집하지 않으며, 회원 가입이나 로그인이 없습니다.</li>
+    <li>Android 기기의 자동 백업을 켜 둔 경우, Android가 앱 데이터를 이용자 본인의 Google 계정에 백업할 수 있습니다. 이는 Google이 제공하는 기기 기능이며 운영자는 이 데이터에 접근할 수 없습니다.</li>
+  </ul>
+
+  <p><strong>지도 표시</strong>: 지도를 보여 줄 때 앱은 지도 이미지를 받기 위해 OpenFreeMap(openfreemap.org) 서버에 접속합니다. 이때 일반적인 인터넷 접속과 마찬가지로 기기의 IP 주소와 요청한 지도 영역이 해당 서버에 전달됩니다. 앱은 기기의 위치 정보를 사용하지 않으며, 받은 지도는 기기에 임시로 저장됩니다.</p>
+  <p><strong>앱 평가</strong>: 앱 안에서 평가 창을 띄울 때 Google Play 인앱 리뷰 기능을 사용하며, 평가 내용은 Google Play가 처리합니다.</p>
+
+  <h2>2. 처리 목적</h2>
+  <ul>
+    <li>집중(운행) 기록과 설정의 저장·표시</li>
+    <li>집중하는 동안 진행 상황 표시와 알림</li>
+    <li>지도 표시</li>
+  </ul>
+
+  <h2>3. 보유 기간 및 파기</h2>
+  <ul>
+    <li>기기에 저장된 데이터는 이용자가 삭제하거나 앱을 삭제할 때까지 보관되며, 앱을 삭제하면 함께 삭제됩니다.</li>
+    <li>OpenFreeMap과 Google Play가 처리하는 정보는 각 서비스의 정책에 따릅니다.</li>
+  </ul>
+
+  <h2>4. 제3자 제공 및 처리 위탁</h2>
+  <p>운영자는 이용자의 정보를 제3자에게 제공하거나 처리를 위탁하지 않습니다. 지도 표시와 앱 평가 과정에서 접속하는 서비스는 다음과 같습니다.</p>
+  <ul>
+    <li>OpenFreeMap: 지도 이미지 제공 (IP 주소, 요청한 지도 영역)</li>
+    <li>Google LLC (Google Play 인앱 리뷰): 앱 평가 창 제공 (<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>)</li>
+  </ul>
+
+  <h2>5. 앱 권한</h2>
+  <ul>
+    <li>인터넷(INTERNET): 지도를 받기 위해 사용합니다.</li>
+    <li>알림(POST_NOTIFICATIONS): 이용자가 켠 알림을 보내기 위해 사용합니다. 허용하지 않아도 다른 기능은 쓸 수 있습니다.</li>
+    <li>포그라운드 서비스(FOREGROUND_SERVICE): 집중하는 동안 진행 상황을 알림으로 보여 주기 위해 사용합니다.</li>
+    <li>부팅 완료 수신(RECEIVE_BOOT_COMPLETED): 기기를 다시 켠 뒤에도 예약한 알림을 유지하기 위해 사용합니다.</li>
+    <li>진동(VIBRATE): 알림과 반응에 진동을 주기 위해 사용합니다.</li>
+  </ul>
+
+  <h2>6. 이용자의 권리</h2>
+  <p>이용자는 앱 안에서 기록을 직접 수정·삭제할 수 있고, 앱을 삭제하면 기기의 데이터도 함께 삭제됩니다. 그 밖의 열람·정정·삭제·처리정지 요청은 아래 이메일로 할 수 있으며, 지체 없이 처리합니다.</p>
+
+  <h2>7. 아동의 개인정보</h2>
+  <p>본 앱은 만 14세 미만 아동을 주 대상으로 하지 않으며, 아동의 개인정보를 따로 수집하지 않습니다.</p>
+
+  <h2>8. 개인정보 보호책임자 및 문의</h2>
+  <p>개인정보 보호책임자: 앱 운영자 (ironkim)<br>이메일: <a href="mailto:ironkim7nz@gmail.com">ironkim7nz@gmail.com</a></p>
+
+  <h2>9. 방침의 변경</h2>
+  <p>이 방침이 바뀌면 이 페이지에 공지합니다. 이 방침은 2026년 12월 12일부터 시행합니다.</p>
 </body>
 </html>

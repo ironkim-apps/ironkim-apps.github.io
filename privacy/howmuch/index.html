@@ -5,17 +5,80 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>간편가계부 개인정보처리방침</title>
   <style>
-    body { font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height: 1.7; color: #1d1d1f; max-width: 42rem; margin: 0 auto; padding: 48px 20px; word-break: keep-all; }
-    h1 { font-size: 1.6rem; }
-    .meta { color: #6e6e73; }
-    a { color: inherit; text-underline-offset: 3px; }
+    body { font-family: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height: 1.75; color: #1d1d1f; background: #fff; max-width: 42rem; margin: 0 auto; padding: 48px 20px 80px; word-break: keep-all; }
+    @media (prefers-color-scheme: dark) { body { color: #ececee; background: #141416; } .meta { color: #a3a3a8 !important; } h2 { border-color: #2e2e33 !important; } }
+    h1 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 8px; }
+    .meta { color: #6e6e73; margin: 0 0 32px; font-size: 0.95rem; }
+    h2 { font-size: 1.1rem; margin: 36px 0 10px; padding-top: 24px; border-top: 1px solid #eaeaea; }
+    p, li { font-size: 0.97rem; }
     ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: inherit; text-underline-offset: 3px; }
   </style>
 </head>
 <body>
-  <!-- 방침 내용을 여기에 써요. 주소: https://ironkim-apps.github.io/privacy/howmuch/ (폴더 이름을 바꾸면 주소가 바뀌어요) -->
   <h1>간편가계부 개인정보처리방침</h1>
-  <p class="meta">패키지: com.ironkim.howmuch</p>
-  <p>준비 중이에요.</p>
+  <p class="meta">패키지: com.ironkim.howmuch<br>시행일: 2026년 12월 12일</p>
+
+  <h2>1. 처리하는 정보</h2>
+  <p>본 앱의 가계부 내역은 기본적으로 이용자의 기기 안에만 저장됩니다. 이용자가 "함께 보기"를 직접 사용하는 경우에만 아래 정보가 서버에 저장됩니다.</p>
+  <ul>
+    <li>기기에만 저장되는 정보: 가계부 내역(이름, 금액, 날짜, 카테고리, 메모), 카테고리, 반복 내역, 앱 설정</li>
+    <li>이름, 이메일, 전화번호 같은 개인 식별 정보는 수집하지 않으며, 회원 가입이나 로그인이 없습니다.</li>
+    <li>Android 기기의 자동 백업을 켜 둔 경우, Android가 앱 데이터를 이용자 본인의 Google 계정에 백업할 수 있습니다. 이는 Google이 제공하는 기기 기능이며 운영자는 이 데이터에 접근할 수 없습니다.</li>
+    <li>백업 파일과 엑셀 내보내기 파일은 이용자가 직접 실행한 경우에만 만들어지며, 이용자가 고른 위치에 저장됩니다.</li>
+  </ul>
+
+  <p><strong>함께 보기 (선택 기능)</strong>: 코드로 연결한 가족·친구와 가계부를 함께 보는 기능입니다. 이용자가 함께 보기에서 코드를 만들거나 연결을 요청하기 전에는 서버에 아무 정보도 저장되지 않습니다. 사용하면 다음 정보가 서버에 저장됩니다.</p>
+  <ul>
+    <li>앱 식별자: 익명 로그인으로 만들어지는 임의의 ID (이름·이메일·전화번호와 연결되지 않습니다)</li>
+    <li>연결용 6자리 코드, 이용자가 정한 표시 이름(정한 경우에만)</li>
+    <li>연결 요청·수락 상태, 연결한 상대의 앱 식별자, 공유 범위</li>
+    <li>연결한 상대에게 보여 줄 가계부 내역의 사본(이름, 금액, 날짜, 수입/지출 구분, 카테고리 이름, 메모, 입력 시각). 공유 범위 밖의 내역은 전송되지 않습니다.</li>
+  </ul>
+  <p>서버에 저장된 정보는 이용자가 직접 연결을 수락한 사람만 볼 수 있으며, 운영자는 이를 다른 목적으로 이용하지 않습니다.</p>
+
+  <h2>2. 처리 목적</h2>
+  <ul>
+    <li>가계부 기록과 설정의 저장·표시</li>
+    <li>함께 보기 연결과 공유 내역 전달</li>
+    <li>이용자가 설정한 알림 제공</li>
+  </ul>
+
+  <h2>3. 보유 기간 및 파기</h2>
+  <ul>
+    <li>기기에 저장된 데이터는 이용자가 삭제하거나 앱을 삭제할 때까지 보관되며, 앱을 삭제하면 함께 삭제됩니다.</li>
+    <li>이용자가 내보낸 파일은 이용자가 고른 위치에 남으며, 이용자가 직접 삭제해야 합니다.</li>
+    <li>함께 보기 연결 요청은 7일이 지나면 만료됩니다.</li>
+    <li>연결을 끊으면 그 연결로 공유된 내역 사본이 서버에서 삭제됩니다.</li>
+    <li>함께 보기 화면의 [함께 보기 초기화]를 누르면 서버에 저장된 내 코드, 이름, 연결, 공유 내역이 즉시 삭제됩니다. 초기화하지 않고 앱을 삭제했다면 아래 이메일로 삭제를 요청할 수 있습니다.</li>
+  </ul>
+
+  <h2>4. 제3자 제공 및 처리 위탁</h2>
+  <p>운영자는 이용자의 정보를 제3자에게 제공하지 않습니다. 함께 보기 기능을 위해 다음과 같이 처리를 위탁합니다.</p>
+  <ul>
+    <li>수탁자: Google LLC (Firebase Authentication, Cloud Firestore)</li>
+    <li>위탁 업무: 익명 로그인, 함께 보기 정보의 저장과 전달</li>
+    <li>저장 위치: Cloud Firestore 대한민국(서울) 리전. 익명 로그인 정보는 Google의 서버(국외 포함)에서 처리됩니다.</li>
+    <li>보유 기간: 위 3번과 같습니다. (<a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호 안내</a>)</li>
+  </ul>
+
+  <h2>5. 앱 권한</h2>
+  <ul>
+    <li>인터넷(INTERNET): 함께 보기 정보를 주고받기 위해 사용합니다.</li>
+    <li>알림(POST_NOTIFICATIONS): 이용자가 켠 알림을 보내기 위해 사용합니다. 허용하지 않아도 다른 기능은 쓸 수 있습니다.</li>
+  </ul>
+
+  <h2>6. 이용자의 권리</h2>
+  <p>이용자는 앱 안에서 기록을 직접 수정·삭제할 수 있고, 앱을 삭제하면 기기의 데이터도 함께 삭제됩니다. 그 밖의 열람·정정·삭제·처리정지 요청은 아래 이메일로 할 수 있으며, 지체 없이 처리합니다.</p>
+
+  <h2>7. 아동의 개인정보</h2>
+  <p>본 앱은 만 14세 미만 아동을 주 대상으로 하지 않으며, 아동의 개인정보를 따로 수집하지 않습니다.</p>
+
+  <h2>8. 개인정보 보호책임자 및 문의</h2>
+  <p>개인정보 보호책임자: 앱 운영자 (ironkim)<br>이메일: <a href="mailto:ironkim7nz@gmail.com">ironkim7nz@gmail.com</a></p>
+
+  <h2>9. 방침의 변경</h2>
+  <p>이 방침이 바뀌면 이 페이지에 공지합니다. 이 방침은 2026년 12월 12일부터 시행합니다.</p>
 </body>
 </html>
